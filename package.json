@@ -1,0 +1,28 @@
+{
+  "name": "hub-leitura-test-cy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress run",
+    "test:chrome": "npx cypress run --browser chrome"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ana-Monici/hub-leitura-test-cy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ana-Monici/hub-leitura-test-cy/issues"
+  },
+  "homepage": "https://github.com/Ana-Monici/hub-leitura-test-cy#readme",
+  "devDependencies": {
+    "cypress": "^15.18.0"
+  },
+  "dependencies": {
+    "faker-br": "^0.5.0"
+  }
+}
